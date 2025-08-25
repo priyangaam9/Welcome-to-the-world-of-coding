@@ -1,0 +1,7 @@
+print("Hello, my name is", "Priyangaa", "Mohan")
+print("This year I am studying 5 subjects,", " they are: ")
+print("Maths")
+print("English")
+print("Spanish")
+print("Human Biology")
+print("Chemistry")
